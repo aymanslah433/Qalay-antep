@@ -1,0 +1,156 @@
+
+  @import url('https://fonts.googleapis.com/css2?family=Afacad:wght@400;700&family=Caveat&family=Marhey:wght@300&family=Nova+Square&display=swap');
+
+body{
+  background-color:black;
+}
+
+ 
+img{
+  height: 40vh;
+text-align: center;
+  text-decoration: underline 7px ;
+  
+border:darkblue  4px solid;
+border-radius: 50%;
+display: block;
+margin: 0px auto;
+line-height: 30px;
+}
+.logo{
+    color: rgb(255, 255, 255);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  text-decoration: underline 7px #710a01;
+    font-family: monospace;
+    font-size: 50px;
+    line-height: 70px;
+    font-family: 'Marhey', sans-serif;
+}
+
+i{
+  color: #ffffff;
+  margin: 30px;
+ font-size: 30px;
+border: darkblue solid 3px;
+ height: 40px;
+ width: 130px;
+ padding: 3px ;
+ text-align: center;
+ border-radius: 7px;
+box-shadow: 1px 8px 9px #000000;
+display: inline-block;
+transition: 1s;
+
+}
+
+
+i:hover{
+  color: rgb(0, 0, 0);
+  background-color: snow;
+  transform: scale(1.1);
+
+ 
+}
+
+.social{
+text-align: center;
+
+}
+
+footer{
+  font-size: 19px;
+  text-align: center;
+  font-family:monospace;
+ color: #ffffff;
+}
+
+
+h1{
+  color: #ffffff;
+  font-size: 23px;
+ text-align: center;
+  letter-spacing: 2px;
+  font-family: 'Marhey', sans-serif;
+}
+h3{
+  color: #ffffff;
+  font-size: 23px;
+  text-align: center;
+line-height: 20px;
+text-decoration: underline 2px blue;
+font-family: 'Marhey', sans-serif;
+}
+.textt{
+color: #ffffff;
+}
+
+
+iframe{
+  border-radius: 30px;
+transition: 1s;
+}
+
+iframe:hover{
+  transform: translateY(5px);
+  border: 2px #710a01 solid ;
+}
+body{
+    background: #111;
+}
+
+.box{
+    width: 300px;
+    height: 120px;
+    border: snow#2979ff;
+    border-radius: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 100px auto;
+    text-align: center;
+}
+.whatsapp-icon {
+    bottom: 20px;
+    right: 20px;
+    color: white;
+    font-size: 30px;
+    padding: 15px;
+    border-radius: 50%;
+    width: 300px;
+    height: 120px;
+    border: snow#2979ff;
+    border-radius: 15px;
+    margin: 100px auto;
+    text-align: center;
+    
+}
+.box i{
+    font-size: 60px;
+    color: white;
+}
+
+
+/* For desktop: */
+.col-1 {width: 8.33%;}
+.col-2 {width: 16.66%;}
+.col-3 {width: 25%;}
+.col-4 {width: 33.33%;}
+.col-5 {width: 41.66%;}
+.col-6 {width: 50%;}
+.col-7 {width: 58.33%;}
+.col-8 {width: 66.66%;}
+.col-9 {width: 75%;}
+.col-10 {width: 83.33%;}
+.col-11 {width: 91.66%;}
+.col-12 {width: 100%;}
+
+@media only screen and (max-width: 768px) {
+  /* For mobile phones: */
+  [class*="col-"] {
+    width: 100%;
+  }
+}
+
+
